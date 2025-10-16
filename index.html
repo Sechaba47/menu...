@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" type="text/css" href="styles.css">
+  <title>Discover South Africa</title>
+</head>
+<body>
+  <div class="grid-container">
+    <div class="item1">
+      <label id="menu-icon" class="menu-icon">&#9776;</label>
+
+<nav class="slide-menu">
+  <ul>
+    <li><a href="New.html">New tab</li>
+    <li><a href="About.html">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Downloads</a></li>
+    <li><a href="#">History</a></li>
+  </ul>
+</nav>
+
+<script>
+  const menuIcon = document.getElementById("menu-icon");
+  const slideMenu = document.querySelector(".slide-menu");
+
+  menuIcon.addEventListener("click", () => {
+    slideMenu.classList.toggle("open");
+  });
+</script>
+
+<h1>Welcome to South Africa</h1>
+    </div>
+    <div class="item2">
+      <ul>
+        <li>About South Africa</a></li>
+        <li>Top Destinations</li>
+        <li>Culture & Heritage</li>
+      </ul>
+    </div>
+    <div class="item3">
+      <h1>Explore the Rainbow Nation</h1>
+      <p>South Africa is known for its diverse cultures, stunning landscapes, and rich history. From the iconic Table Mountain to the vast Kruger National Park, there's something for every traveler.</p>
+      <p>Home to 11 official languages and vibrant cities like Cape Town and Johannesburg, South Africa offers a unique blend of modernity and tradition.</p>
+    </div>
+    <div class="item4">
+      <img src="flag.webp" alt="Flag of South Africa" />
+    </div>
+    <div class="item5">
+      &copy; 2025 Discover South Africa. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
